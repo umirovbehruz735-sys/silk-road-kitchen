@@ -10,9 +10,9 @@ Each phase has its own plan, requirements and validation checklist. The checkbox
 
 ## Phase 2 — Menu and dish details
 
-- [ ] Add mock MenuItem records with prices, preparation times and bundled photographs.
-- [ ] Group the items by category and show prices in UZS.
-- [ ] Open the selected dish, let the guest add it to a draft and return to the menu or book.
+- [x] Add mock MenuItem records with prices, preparation times and bundled photographs.
+- [x] Group the items by category and show prices in UZS.
+- [x] Open the selected dish, let the guest add it to a draft and return to the menu or book.
 
 ## Phase 3 — Book a table
 
