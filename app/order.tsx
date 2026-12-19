@@ -1,3 +1,3 @@
 import { screen } from '../src/mobile'
-import { Heading } from '../src/ui'
-export default screen(() => <Heading tag="Silk Road Kitchen" title="Pre-order" />)
+import { Order } from '../src/Order'
+export default screen(Order)

@@ -1,11 +1,11 @@
+import AsyncStorage from '@react-native-async-storage/async-storage'
 import { useSyncExternalStore, type ComponentType } from 'react'
 import { KeyboardAvoidingView, Platform, ScrollView } from 'react-native'
-import { useRouter } from 'expo-router'
-import { usePathname } from 'expo-router'
+import { useRouter, usePathname } from 'expo-router'
 import { Session, type Page, type Props } from './session'
 import { colors } from './ui'
 
-export const session = new Session()
+export const session = new Session(AsyncStorage)
 export function useGo() {
   const router = useRouter()
   return (page: Page) => router.navigate(page === 'index' ? '/' : `/${page}`)
