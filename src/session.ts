@@ -1,5 +1,5 @@
 import { makeBooking, kitchenTicket, type Booking } from './service.ts'
-import { availableTable, contactIssue, days, type Customer, type Slot } from './tables.ts'
+import { availableTable, contactIssue, days, timeAt, type Customer, type Slot } from './tables.ts'
 import { menu } from './catalog.ts'
 
 export type Page = 'index' | 'menu' | 'dish' | 'book' | 'order' | 'confirmed' | 'bookings'
@@ -80,6 +80,34 @@ export class Session {
     }
   }
 
+  pendingCancel = ''
+  cancelError = ''
+  askCancel(reference: string) {
+    this.pendingCancel = reference
+    this.cancelError = ''
+    this.changed()
+  }
+  async cancel(reference: string, now = Date.now()) {
+    if (this.busy || !this.ready) return
+    const b = this.bookings.find(item => item.reference === reference)
+    if (!b || b.status !== 'confirmed' || timeAt(b.date, b.time) <= now) {
+      this.askCancel('')
+      return
+    }
+    this.busy = true
+    this.cancelError = ''
+    this.changed()
+    try {
+      const cancelled: Booking = { ...b, status: 'cancelled' }
+      await this.save(this.bookings.map(item => item === b ? cancelled : item))
+      this.pendingCancel = ''
+    } catch (e) {
+      this.cancelError = e instanceof Error ? e.message : 'Could not cancel the booking.'
+    } finally {
+      this.busy = false
+      this.changed()
+    }
+  }
   message = ''
   week = 0
   editSlot(value: Partial<Slot>) {

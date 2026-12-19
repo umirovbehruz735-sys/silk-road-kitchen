@@ -28,9 +28,9 @@ Each phase has its own plan, requirements and validation checklist. The checkbox
 
 ## Phase 5 — My Bookings and cancellation
 
-- [ ] Restore local data and present upcoming visits, previous visits and cancellations.
-- [ ] Display each booking reference, status, table, party size, time, dishes and total.
-- [ ] Ask for confirmation before cancelling. Persist the change and remove the pending kitchen ticket.
+- [x] Restore local data and present upcoming visits, previous visits and cancellations.
+- [x] Display each booking reference, status, table, party size, time, dishes and total.
+- [x] Ask for confirmation before cancelling. Persist the change and remove the pending kitchen ticket.
 
 ## Later
 
