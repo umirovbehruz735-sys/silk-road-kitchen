@@ -52,4 +52,17 @@ The separate standalone browser preview in the hand-in package needs no installa
 
 [Expo SDK 55](https://docs.expo.dev/versions/v55.0.0/) · [Expo Router](https://docs.expo.dev/versions/v55.0.0/sdk/router/) · [AsyncStorage](https://docs.expo.dev/versions/v55.0.0/sdk/async-storage/)
 
-The six food images are generated illustrations for this prototype. The restaurant name, stakeholder brief and assignments come from Introduction to IT, Homework 13 and the accompanying starter project.
+## Menu photography
+
+The six photographs are bundled locally. The links below open the source pages on Wikimedia Commons. The license shown for each photograph also applies to its resized or cropped version.
+
+| Menu item | Original photograph | Photographer | License | Preparation |
+|---|---|---|---|---|
+| Tashkent Plov | [14T 20240407 19.jpg](https://commons.wikimedia.org/wiki/File:14T_20240407_19.jpg) | BeshevI | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Resized |
+| Lamb Shashlik | [14T 20240408 20.jpg](https://commons.wikimedia.org/wiki/File:14T_20240408_20.jpg) | BeshevI | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Cropped and resized |
+| Manti | [Manti 1.jpg](https://commons.wikimedia.org/wiki/File:Manti_1.jpg) | Scudsvlad | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Resized |
+| Achichuk | [Ачік-чучук.jpg](https://commons.wikimedia.org/wiki/File:%D0%90%D1%87%D1%96%D0%BA-%D1%87%D1%83%D1%87%D1%83%D0%BA.jpg) | Olexdj | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Resized |
+| Spring Salad | [Cucumber, Radishes, Mint & Feta Salad (8395667977).jpg](https://commons.wikimedia.org/wiki/File:Cucumber%2C_Radishes%2C_Mint_%26_Feta_Salad_%288395667977%29.jpg) | Cajsa Lilliehook | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | Resized |
+| Green Tea | [Uzbek tea couple with traditional coloration.jpg](https://commons.wikimedia.org/wiki/File:Uzbek_tea_couple_with_traditional_coloration.jpg) | Ekaterina Kvelidze | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Cropped and resized |
+
+The photographs illustrate the dishes. The shashlik photo shows a mixed grill. The spring salad in the original photo contains mint and feta. The restaurant name, stakeholder brief and assignments come from Introduction to IT, Homework 13 and the accompanying starter project.
