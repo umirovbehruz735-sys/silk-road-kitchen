@@ -1,0 +1,24 @@
+name: Verify Expo application
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install project dependencies
+        run: npm install --no-audit --no-fund
+      - name: Check TypeScript
+        run: npx tsc --noEmit
+      - name: Test booking logic
+        run: npm test
+      - name: Check Expo package compatibility
+        run: npx expo install --check
+      - name: Build Expo web application
+        run: npx expo export --platform web
