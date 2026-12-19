@@ -22,9 +22,9 @@ Each phase has its own plan, requirements and validation checklist. The checkbox
 
 ## Phase 4 — Pre-order and confirmation
 
-- [ ] Change quantities, calculate line totals and display the order total in UZS.
-- [ ] Enforce the two-hour cut-off and calculate the start time for the longest dish.
-- [ ] Recheck the table, create and save a confirmed booking, send its ticket to the local kitchen and display its reference.
+- [x] Change quantities, calculate line totals and display the order total in UZS.
+- [x] Enforce the two-hour cut-off and calculate the start time for the longest dish.
+- [x] Recheck the table, create and save a confirmed booking, send its ticket to the local kitchen and display its reference.
 
 ## Phase 5 — My Bookings and cancellation
 

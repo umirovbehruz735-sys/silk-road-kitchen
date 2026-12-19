@@ -51,6 +51,7 @@ export function Book({ m, go }: Props) {
     </View>
     <Text style={s.small}>Demo only. Use sample contact details.</Text>
     {!!m.message && <Notice error>{m.message}</Notice>}
-    <Button label="Continue to pre-order" disabled={!table} onPress={() => m.next(go)} />
+    {!!m.storageError && <Notice error>{m.storageError}</Notice>}
+    <Button label="Continue to pre-order" disabled={!table || !m.ready || m.busy} onPress={() => m.next(go)} />
   </View>
 }
