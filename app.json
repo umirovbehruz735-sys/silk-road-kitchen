@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Silk Road Kitchen",
+    "slug": "silk-road-kitchen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "silkroadkitchen",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "web": {
+      "bundler": "metro"
+    },
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
