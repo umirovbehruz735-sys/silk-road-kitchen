@@ -1,26 +1,37 @@
 # Roadmap
 
-Phases are small: each one is a slice of the app that can be built, checked
-and merged on its own.
+Each phase has its own plan, requirements and validation checklist. The checkboxes track implementation. See docs/verification.md for actual test coverage and pending device checks.
 
 ## Phase 1 — Home screen
-- [ ] Remove the example code of the Expo template (`npm run reset-project`)
-- [ ] Tab bar with Home, Menu and My Bookings
-- [ ] Home screen as in `docs/wireframes/`: restaurant name, photo, opening
-      hours, "Book a table" and "View menu" buttons
 
-## Phase 2 — Menu
-- [ ] Mock data for menu items, following the `MenuItem` class
-- [ ] Menu screen grouped by category, with photo, name and price in UZS
-- [ ] Dish details screen
+- [ ] Start with a clean Expo Router project without any template demo pages.
+- [ ] Add persistent Home, Menu and My Bookings tabs with readable labels.
+- [ ] Show the name, a local plov photograph, daily hours, Book a table and View menu.
+
+## Phase 2 — Menu and dish details
+
+- [ ] Add mock MenuItem records with prices, preparation times and bundled photographs.
+- [ ] Group the items by category and show prices in UZS.
+- [ ] Open the selected dish, let the guest add it to a draft and return to the menu or book.
 
 ## Phase 3 — Book a table
-- [ ] TODO: use your wireframes and the sequence diagram
 
-## Phase 4 — Pre-order
-- [ ] TODO
+- [ ] Offer Tashkent dates, opening times, party size, name and phone.
+- [ ] Match the smallest suitable free table and show alternatives when a slot is full.
+- [ ] Validate contact details and future times before proceeding. Reuse the check on confirmation.
 
-## Phase 5 — My Bookings
-- [ ] TODO
+## Phase 4 — Pre-order and confirmation
 
-Later (not planned yet): online payment, reviews, loyalty points.
+- [ ] Change quantities, calculate line totals and display the order total in UZS.
+- [ ] Enforce the two-hour cut-off and calculate the start time for the longest dish.
+- [ ] Recheck the table, create and save a confirmed booking, send its ticket to the local kitchen and display its reference.
+
+## Phase 5 — My Bookings and cancellation
+
+- [ ] Restore local data and present upcoming visits, previous visits and cancellations.
+- [ ] Display each booking reference, status, table, party size, time, dishes and total.
+- [ ] Ask for confirmation before cancelling. Persist the change and remove the pending kitchen ticket.
+
+## Later
+
+Shared inventory and a live kitchen connection would require a backend. Payments, reviews, loyalty points and reminders are outside this lab.
