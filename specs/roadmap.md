@@ -4,9 +4,9 @@ Each phase has its own plan, requirements and validation checklist. The checkbox
 
 ## Phase 1 — Home screen
 
-- [ ] Start with a clean Expo Router project without any template demo pages.
-- [ ] Add persistent Home, Menu and My Bookings tabs with readable labels.
-- [ ] Show the name, a local plov photograph, daily hours, Book a table and View menu.
+- [x] Start with a clean Expo Router project without any template demo pages.
+- [x] Add persistent Home, Menu and My Bookings tabs with readable labels.
+- [x] Show the name, a local plov photograph, daily hours, Book a table and View menu.
 
 ## Phase 2 — Menu and dish details
 
