@@ -16,9 +16,9 @@ Each phase has its own plan, requirements and validation checklist. The checkbox
 
 ## Phase 3 — Book a table
 
-- [ ] Offer Tashkent dates, opening times, party size, name and phone.
-- [ ] Match the smallest suitable free table and show alternatives when a slot is full.
-- [ ] Validate contact details and future times before proceeding. Reuse the check on confirmation.
+- [x] Offer Tashkent dates, opening times, party size, name and phone.
+- [x] Match the smallest suitable free table and show alternatives when a slot is full.
+- [x] Validate contact details and future times before proceeding. Reuse the check on confirmation.
 
 ## Phase 4 — Pre-order and confirmation
 
